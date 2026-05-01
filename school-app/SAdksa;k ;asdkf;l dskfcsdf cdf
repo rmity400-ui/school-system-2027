@@ -1,0 +1,12 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" conntent="with=device-with, initial-scale=1.0" />
+  <title>School-app<title/>
+<head/>
+<body>
+<div id="root"><div/>
+<script type="module" src="/src/main.jsx"<script/>
+<body/>
+<html/>
+
